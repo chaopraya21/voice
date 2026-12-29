@@ -1,0 +1,11 @@
+{
+  "cnn": {
+    "threshold": 0.45618218183517456,
+    "val_error": 0.0
+  },
+  "ecapa": {
+    "threshold": 0.3788774013519287,
+    "val_error": 0.0
+  },
+  "best": "cnn"
+}
